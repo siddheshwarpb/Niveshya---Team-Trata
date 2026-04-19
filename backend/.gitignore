@@ -1,0 +1,12 @@
+# Secrets — never commit these!
+application.properties
+
+# Maven build output
+target/
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
